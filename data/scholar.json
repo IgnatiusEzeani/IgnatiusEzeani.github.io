@@ -1,20 +1,36 @@
 {
-  "updated": "2026-11-23T16:43:30.934580+00:00",
+  "updated": "2026-11-30T17:39:43.908043+00:00",
   "source": "OpenAlex",
   "profile": "https://scholar.google.com/citations?user=flSvPiMAAAAJ",
   "metrics": {
-    "citations": 1430,
-    "h_index": 11,
-    "i10_index": 15
+    "citations": 1693,
+    "h_index": 12,
+    "i10_index": 17
   },
   "publications": [
     {
       "title": "How Architecture, Typology, and Adaptation Strategies Shape ASR for Low-Resource African Languages: A Controlled Empirical Study",
-      "authors": "Mercy Muchai, Kevin Chege, Nick Mumero Mwangi, Samuel Chege Maina, Felermino Ali, Elizabeth A. Ankrah, et al.",
-      "venue": "arXiv (Cornell University)",
+      "authors": "Mercy Muchai, Kevin Chege, Nick Mumero Mwangi, Samuel Chege Maina, Felermino D. M. A. Ali, Elizabeth A. Ankrah, et al.",
+      "venue": "arXiv",
       "year": 2026,
       "citations": 0,
       "url": "https://doi.org/10.48550/arxiv.2610.39004"
+    },
+    {
+      "title": "AfriStereo: A Culturally Grounded Dataset for Evaluating Stereotypical Bias in Large Language Models",
+      "authors": "Yann Le Beux, Oluchi Audu, Oche David Ankeli, Dhananjay Balakrishnan, Melissah Weya, Marie D. Ralaiarinosy, et al.",
+      "venue": "Language Resources and Evaluation Conference (LREC)",
+      "year": 2026,
+      "citations": 3,
+      "url": "https://doi.org/10.63317/58oaqcxpogdy"
+    },
+    {
+      "title": "GaelEval: Benchmarking LLM Performance for Scottish Gaelic",
+      "authors": "Peter Devine, William Lamb, Beatrice Alex, Ignatius Ezeani, Dawn Knight, Mícheál J. Ó Meachair, et al.",
+      "venue": "Language Resources and Evaluation Conference (LREC)",
+      "year": 2026,
+      "citations": 3,
+      "url": "https://doi.org/10.63317/2yqmx3es6ad5"
     },
     {
       "title": "Corpus-Based Approaches to Igbo Diacritic Restoration",
@@ -25,11 +41,27 @@
       "url": "https://doi.org/10.48550/arxiv.2601.18380"
     },
     {
+      "title": "Reasoning Beyond Labels: Measuring LLM Sentiment in Low-Resource, Culturally Nuanced Contexts",
+      "authors": "Millicent Ochieng, Anja Thieme, Ignatius Ezeani, Risa Ueno, Samuel Chege Maina, Keshet Ronen, et al.",
+      "venue": "Workshop on African Natural Language Processing (AfricaNLP)",
+      "year": 2026,
+      "citations": 9,
+      "url": "https://doi.org/10.18653/v1/2026.africanlp-main.7"
+    },
+    {
+      "title": "AfriStereo: A Culturally Grounded Dataset for Evaluating Stereotypical Bias in Large Language Models",
+      "authors": "Yann Le Beux, Oluchi Audu, Oche David Ankeli, Dhananjay Balakrishnan, Melissah Weya, Marie D. Ralaiarinosy, et al.",
+      "venue": "arXiv",
+      "year": 2025,
+      "citations": 0,
+      "url": "https://doi.org/10.48550/arxiv.2511.22016"
+    },
+    {
       "title": "FreeTxt: Analyse and Visualise Multilingual Qualitative Survey Data for Cultural Heritage sites",
       "authors": "Nouran Khallaf, Ignatius Ezeani, Dawn Knight, Paul Rayson, Mahmoud El‐Haj, John Edward Vidler, et al.",
       "venue": "International conference Recent advances in natural language processing",
       "year": 2025,
-      "citations": 0,
+      "citations": 1,
       "url": "https://doi.org/10.26615/978-954-452-098-4-063"
     },
     {
@@ -37,15 +69,15 @@
       "authors": "Dawn Knight, Nouran Khallaf, Paul Rayson, Mahmoud El‐Haj, Ignatius Ezeani, Steve Morris",
       "venue": "Applied Corpus Linguistics",
       "year": 2024,
-      "citations": 11,
+      "citations": 12,
       "url": "https://doi.org/10.1016/j.acorp.2024.100103"
     },
     {
       "title": "The IgboAPI Dataset: Empowering Igbo Language Technologies through Multi-dialectal Enrichment",
       "authors": "Chris Chinenye Emezue, Ifeoma Okoh, Chinedu Emmanuel Mbonu, Chiamaka Ijeoma Chukwuneke, Daisy Monika Lal, Ignatius Ezeani, et al.",
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "year": 2024,
-      "citations": 1,
+      "citations": 3,
       "url": "https://doi.org/10.48550/arxiv.2405.00997"
     },
     {
@@ -58,7 +90,7 @@
     },
     {
       "title": "Towards an Extensible Framework for Understanding Spatial Narratives",
-      "authors": "Ignatius Ezeani, Paul Rayson, IAN N. GREGORY, Erum Haris, Anthony G. Cohn, John G. Stell, et al.",
+      "authors": "Ignatius Ezeani, Paul Rayson, Ian N. Gregory, Erum Haris, Anthony G. Cohn, John G. Stell, et al.",
       "venue": "ACM SIGSPATIAL International Workshop on Geospatial Humanities (GeoHumanities)",
       "year": 2023,
       "citations": 10,
@@ -66,43 +98,11 @@
     },
     {
       "title": "Spatio-Textual Regions: Extracting Sense of Place from Spatial Narratives",
-      "authors": "Erik B. Steiner, Zephyr Frank, IAN N. GREGORY, David J. Bodenhamer, Ignatius Ezeani",
+      "authors": "Erik B. Steiner, Zephyr Frank, Ian N. Gregory, David J. Bodenhamer, Ignatius Ezeani",
       "venue": "Lancaster EPrints (Lancaster University)",
       "year": 2023,
       "citations": 4,
       "url": "https://doi.org/10.5281/zenodo.8286256"
-    },
-    {
-      "title": "IgboBERT Models: Building and Training Transformer Models for the Igbo Language",
-      "authors": "Chiamaka Ijeoma Chukwuneke, Ignatius Ezeani, Paul Rayson, Mahmoud El‐Haj",
-      "venue": "Language Resources and Evaluation Conference (LREC)",
-      "year": 2022,
-      "citations": 11,
-      "url": "https://doi.org/10.63317/43nkw689teaz"
-    },
-    {
-      "title": "MasakhaNER: Named Entity Recognition for African Languages",
-      "authors": "David Ifeoluwa Adelani, Jade Abbott, Graham Neubig, Daniel D’souza, Julia Kreutzer, Constantine Lignos, et al.",
-      "venue": "Transactions of the Association for Computational Linguistics",
-      "year": 2021,
-      "citations": 428,
-      "url": "https://doi.org/10.1162/tacl_a_00416"
-    },
-    {
-      "title": "MasakhaNER: Named entity recognition for African languages",
-      "authors": "David Ifeoluwa Adelani, Jade Abbott, Graham Neubig, Daniel D’souza, Julia Kreutzer, Constantine Lignos, et al.",
-      "venue": "HAL",
-      "year": 2021,
-      "citations": 210,
-      "url": "https://doi.org/10.1162/tacl"
-    },
-    {
-      "title": "Igbo-English Machine Translation: An Evaluation Benchmark",
-      "authors": "Ignatius Ezeani, Paul Rayson, Ikechukwu Onyenwe, Chinedu Uchechukwu, Mark Hepple",
-      "venue": "arXiv (Cornell University)",
-      "year": 2020,
-      "citations": 42,
-      "url": "https://doi.org/10.48550/arxiv.2004.00648"
     }
   ]
 }
